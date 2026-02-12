@@ -1,0 +1,12 @@
+img{
+    width: 300px;
+    height:300px;
+}
+
+article{
+    margin:0 auto;
+    padding:20px;
+    border: 2px solid tomato;
+    width:400px;
+    height:480px;
+}
